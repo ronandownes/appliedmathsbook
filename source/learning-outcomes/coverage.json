@@ -1,0 +1,188 @@
+{
+  "edition": "1.0",
+  "source": "https://www.curriculumonline.ie/getmedia/46931efd-8fa6-4c31-9ec3-dfb9e870fa1a/Leaving-Certificate-Specification-Applied-Mathematics_EN_1.pdf",
+  "checked": "2026-12-02",
+  "type": "Editorial domain map with teaching links; not exact official code/wording",
+  "domains": [
+    {
+      "page": 16,
+      "topic": "Modelling cycle",
+      "target": "modelling-cycle"
+    },
+    {
+      "page": 16,
+      "topic": "Evidence and reports",
+      "target": "modelling-report"
+    },
+    {
+      "page": 17,
+      "topic": "Network representations",
+      "target": "graphs-matrices"
+    },
+    {
+      "page": 17,
+      "topic": "Matrix products",
+      "target": "matrix-calculation"
+    },
+    {
+      "page": 17,
+      "topic": "Spanning trees",
+      "target": "minimum-spanning-tree"
+    },
+    {
+      "page": 17,
+      "topic": "Shortest paths",
+      "target": "shortest-path"
+    },
+    {
+      "page": 17,
+      "topic": "Dynamic programming",
+      "target": "dynamic-programming"
+    },
+    {
+      "page": 17,
+      "topic": "Staged decisions",
+      "target": "resource-allocation"
+    },
+    {
+      "page": 17,
+      "topic": "Algorithm reasoning",
+      "target": "algorithm-choice"
+    },
+    {
+      "page": 17,
+      "topic": "Project schedules",
+      "target": "project-scheduling"
+    },
+    {
+      "page": 18,
+      "topic": "One-dimensional motion",
+      "target": "displacement-velocity"
+    },
+    {
+      "page": 18,
+      "topic": "Motion graphs",
+      "target": "constant-acceleration"
+    },
+    {
+      "page": 18,
+      "topic": "Motion calculus",
+      "target": "motion-calculus"
+    },
+    {
+      "page": 18,
+      "topic": "Formula derivations",
+      "target": "calculus-motion-derivation"
+    },
+    {
+      "page": 19,
+      "topic": "Vectors",
+      "target": "vector-components"
+    },
+    {
+      "page": 19,
+      "topic": "Vector dynamics",
+      "target": "newtons-laws"
+    },
+    {
+      "page": 19,
+      "topic": "Projectiles",
+      "target": "projectile-motion"
+    },
+    {
+      "page": 19,
+      "topic": "Forces",
+      "target": "free-body-diagrams"
+    },
+    {
+      "page": 19,
+      "topic": "Planes and friction",
+      "target": "inclines-friction"
+    },
+    {
+      "page": 19,
+      "topic": "Connected masses",
+      "target": "connected-masses"
+    },
+    {
+      "page": 19,
+      "topic": "Momentum and impulse",
+      "target": "momentum-collisions"
+    },
+    {
+      "page": 19,
+      "topic": "Oblique collisions",
+      "target": "oblique-collisions"
+    },
+    {
+      "page": 19,
+      "topic": "Resistance and drag",
+      "target": "resistive-forces"
+    },
+    {
+      "page": 19,
+      "topic": "Integration tools",
+      "target": "calculus-tools"
+    },
+    {
+      "page": 20,
+      "topic": "Work and energy",
+      "target": "work-energy"
+    },
+    {
+      "page": 20,
+      "topic": "Elastic forces",
+      "target": "variable-conservative-force"
+    },
+    {
+      "page": 20,
+      "topic": "Circular motion",
+      "target": "vertical-circles"
+    },
+    {
+      "page": 20,
+      "topic": "Dimensional checks",
+      "target": "units-dimensions"
+    },
+    {
+      "page": 21,
+      "topic": "Discrete change",
+      "target": "difference-equations"
+    },
+    {
+      "page": 21,
+      "topic": "Linear recurrences",
+      "target": "second-order-solutions"
+    },
+    {
+      "page": 21,
+      "topic": "Nonlinear recurrences",
+      "target": "nonlinear-recurrence"
+    },
+    {
+      "page": 21,
+      "topic": "Discrete applications",
+      "target": "loans-supply"
+    },
+    {
+      "page": 21,
+      "topic": "Continuous change",
+      "target": "separable-equations"
+    },
+    {
+      "page": 21,
+      "topic": "Reducing order",
+      "target": "reduced-order"
+    },
+    {
+      "page": 21,
+      "topic": "Continuous applications",
+      "target": "cooling-model"
+    },
+    {
+      "page": 21,
+      "topic": "Numerical methods",
+      "target": "euler-method"
+    }
+  ]
+}

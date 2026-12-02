@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<appendix xml:id="glossary">
+  <title>Glossary</title>
+  <p><dl>
+    <li>
+      <title>Acceleration</title>
+      <p>Rate of change of velocity. It is a vector; in one dimension its sign depends on the chosen positive direction. See <xref ref="motion-calculus"/>.</p>
+    </li>
+    <li>
+      <title>Adjacency matrix</title>
+      <p>A matrix recording which vertices are joined, using a stated vertex order and direction convention. See <xref ref="graphs-matrices"/>.</p>
+    </li>
+    <li>
+      <title>Assumption</title>
+      <p>A deliberate simplifying condition used in constructing a model; it should be stated and tested where possible. See <xref ref="modelling-cycle"/>.</p>
+    </li>
+    <li>
+      <title>Differential equation</title>
+      <p>An equation relating a function to one or more of its derivatives. See <xref ref="separable-equations"/>.</p>
+    </li>
+    <li>
+      <title>Displacement</title>
+      <p>Change in position, with direction. It differs from total distance travelled. See <xref ref="displacement-velocity"/>.</p>
+    </li>
+    <li>
+      <title>Equilibrium</title>
+      <p>A state that remains unchanged under the model update or rate equation. See <xref ref="difference-equations"/>.</p>
+    </li>
+    <li>
+      <title>Euler method</title>
+      <p>A numerical method that advances a solution using the slope at the beginning of each step. See <xref ref="euler-method"/>.</p>
+    </li>
+    <li>
+      <title>Free-body diagram</title>
+      <p>A diagram of the external forces acting on one selected object. See <xref ref="free-body-diagrams"/>.</p>
+    </li>
+    <li>
+      <title>Impulse</title>
+      <p>Change in momentum, equal to the time integral of resultant force. See <xref ref="momentum-collisions"/>.</p>
+    </li>
+    <li>
+      <title>Minimum spanning tree</title>
+      <p>A cycle-free connection of all vertices with minimum total edge weight. See <xref ref="minimum-spanning-tree"/>.</p>
+    </li>
+    <li>
+      <title>Model</title>
+      <p>A simplified mathematical representation made for a particular question or decision. See <xref ref="modelling-cycle"/>.</p>
+    </li>
+    <li>
+      <title>Momentum</title>
+      <p>Mass multiplied by velocity; a vector quantity. See <xref ref="momentum-collisions"/>.</p>
+    </li>
+    <li>
+      <title>Parameter</title>
+      <p>A quantity held fixed during one calculation or run of a model. See <xref ref="sensitivity"/>.</p>
+    </li>
+    <li>
+      <title>Recurrence relation</title>
+      <p>An equation specifying a sequence term using previous terms. See <xref ref="difference-equations"/>.</p>
+    </li>
+    <li>
+      <title>Residual</title>
+      <p>An observed value minus the corresponding prediction. See <xref ref="data-validation"/>.</p>
+    </li>
+    <li>
+      <title>Sensitivity</title>
+      <p>How a model output changes when an input or assumption is changed. See <xref ref="sensitivity"/>.</p>
+    </li>
+    <li>
+      <title>Terminal velocity</title>
+      <p>A limiting velocity at which the model resultant force and acceleration are zero. See <xref ref="reduced-order"/>.</p>
+    </li>
+    <li>
+      <title>Vector</title>
+      <p>A quantity represented by magnitude and direction, or by components in specified directions. See <xref ref="vector-components"/>.</p>
+    </li>
+    <li>
+      <title>Work</title>
+      <p>Energy transferred by a force through displacement; for a constant force it is the dot product of force and displacement. See <xref ref="work-energy"/>.</p>
+    </li>
+  </dl>
+</p></appendix>

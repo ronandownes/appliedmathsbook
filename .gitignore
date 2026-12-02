@@ -1,0 +1,11 @@
+output/
+logs/
+generated-assets/
+.venv/
+__pycache__/
+*.pyc
+site/book/
+site/assets/
+site/downloads/
+site/favicon.svg
+site/.nojekyll

@@ -1,0 +1,172 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<chapter xml:id="learning-outcomes">
+  <title>Learning outcomes and teaching links</title>
+  <introduction>
+    <p>Find a topic, open its teaching, then try the practice. This is an editorial map of the official outcome domains. The short topic labels are not official outcome codes. Source links open the relevant specification page.</p>
+    <p>The official PDF gives exact wording and level distinctions: normal type applies at both levels; bold adds Higher Level requirements.</p>
+  </introduction>
+  <section>
+    <title>Modelling</title>
+    <p><dl>
+      <li xml:id="am-map-01">
+        <title>Modelling cycle</title>
+        <p><xref ref="modelling-cycle" text="custom">Teaching and practice</xref> · <url visual="" href="https://www.curriculumonline.ie/getmedia/46931efd-8fa6-4c31-9ec3-dfb9e870fa1a/Leaving-Certificate-Specification-Applied-Mathematics_EN_1.pdf#page=16">Source p. 16</url></p>
+      </li>
+      <li xml:id="am-map-02">
+        <title>Evidence and reports</title>
+        <p><xref ref="modelling-report" text="custom">Teaching and practice</xref> · <url visual="" href="https://www.curriculumonline.ie/getmedia/46931efd-8fa6-4c31-9ec3-dfb9e870fa1a/Leaving-Certificate-Specification-Applied-Mathematics_EN_1.pdf#page=16">Source p. 16</url></p>
+      </li>
+    </dl>
+  </p></section>
+  <section>
+    <title>Networks and graphs</title>
+    <p><dl>
+      <li xml:id="am-map-03">
+        <title>Network representations</title>
+        <p><xref ref="graphs-matrices" text="custom">Teaching and practice</xref> · <url visual="" href="https://www.curriculumonline.ie/getmedia/46931efd-8fa6-4c31-9ec3-dfb9e870fa1a/Leaving-Certificate-Specification-Applied-Mathematics_EN_1.pdf#page=17">Source p. 17</url></p>
+      </li>
+      <li xml:id="am-map-04">
+        <title>Matrix products</title>
+        <p><xref ref="matrix-calculation" text="custom">Teaching and practice</xref> · <url visual="" href="https://www.curriculumonline.ie/getmedia/46931efd-8fa6-4c31-9ec3-dfb9e870fa1a/Leaving-Certificate-Specification-Applied-Mathematics_EN_1.pdf#page=17">Source p. 17</url></p>
+      </li>
+      <li xml:id="am-map-05">
+        <title>Spanning trees</title>
+        <p><xref ref="minimum-spanning-tree" text="custom">Teaching and practice</xref> · <url visual="" href="https://www.curriculumonline.ie/getmedia/46931efd-8fa6-4c31-9ec3-dfb9e870fa1a/Leaving-Certificate-Specification-Applied-Mathematics_EN_1.pdf#page=17">Source p. 17</url></p>
+      </li>
+      <li xml:id="am-map-06">
+        <title>Shortest paths</title>
+        <p><xref ref="shortest-path" text="custom">Teaching and practice</xref> · <url visual="" href="https://www.curriculumonline.ie/getmedia/46931efd-8fa6-4c31-9ec3-dfb9e870fa1a/Leaving-Certificate-Specification-Applied-Mathematics_EN_1.pdf#page=17">Source p. 17</url></p>
+      </li>
+      <li xml:id="am-map-07">
+        <title>Dynamic programming</title>
+        <p><xref ref="dynamic-programming" text="custom">Teaching and practice</xref> · <url visual="" href="https://www.curriculumonline.ie/getmedia/46931efd-8fa6-4c31-9ec3-dfb9e870fa1a/Leaving-Certificate-Specification-Applied-Mathematics_EN_1.pdf#page=17">Source p. 17</url></p>
+      </li>
+      <li xml:id="am-map-08">
+        <title>Staged decisions</title>
+        <p><xref ref="resource-allocation" text="custom">Teaching and practice</xref> · <url visual="" href="https://www.curriculumonline.ie/getmedia/46931efd-8fa6-4c31-9ec3-dfb9e870fa1a/Leaving-Certificate-Specification-Applied-Mathematics_EN_1.pdf#page=17">Source p. 17</url></p>
+      </li>
+      <li xml:id="am-map-09">
+        <title>Algorithm reasoning</title>
+        <p><xref ref="algorithm-choice" text="custom">Teaching and practice</xref> · <url visual="" href="https://www.curriculumonline.ie/getmedia/46931efd-8fa6-4c31-9ec3-dfb9e870fa1a/Leaving-Certificate-Specification-Applied-Mathematics_EN_1.pdf#page=17">Source p. 17</url></p>
+      </li>
+      <li xml:id="am-map-10">
+        <title>Project schedules</title>
+        <p><xref ref="project-scheduling" text="custom">Teaching and practice</xref> · <url visual="" href="https://www.curriculumonline.ie/getmedia/46931efd-8fa6-4c31-9ec3-dfb9e870fa1a/Leaving-Certificate-Specification-Applied-Mathematics_EN_1.pdf#page=17">Source p. 17</url></p>
+      </li>
+    </dl>
+  </p></section>
+  <section>
+    <title>The physical world</title>
+    <p><dl>
+      <li xml:id="am-map-11">
+        <title>One-dimensional motion</title>
+        <p><xref ref="displacement-velocity" text="custom">Teaching and practice</xref> · <url visual="" href="https://www.curriculumonline.ie/getmedia/46931efd-8fa6-4c31-9ec3-dfb9e870fa1a/Leaving-Certificate-Specification-Applied-Mathematics_EN_1.pdf#page=18">Source p. 18</url></p>
+      </li>
+      <li xml:id="am-map-12">
+        <title>Motion graphs</title>
+        <p><xref ref="constant-acceleration" text="custom">Teaching and practice</xref> · <url visual="" href="https://www.curriculumonline.ie/getmedia/46931efd-8fa6-4c31-9ec3-dfb9e870fa1a/Leaving-Certificate-Specification-Applied-Mathematics_EN_1.pdf#page=18">Source p. 18</url></p>
+      </li>
+      <li xml:id="am-map-13">
+        <title>Motion calculus</title>
+        <p><xref ref="motion-calculus" text="custom">Teaching and practice</xref> · <url visual="" href="https://www.curriculumonline.ie/getmedia/46931efd-8fa6-4c31-9ec3-dfb9e870fa1a/Leaving-Certificate-Specification-Applied-Mathematics_EN_1.pdf#page=18">Source p. 18</url></p>
+      </li>
+      <li xml:id="am-map-14">
+        <title>Formula derivations</title>
+        <p><xref ref="calculus-motion-derivation" text="custom">Teaching and practice</xref> · <url visual="" href="https://www.curriculumonline.ie/getmedia/46931efd-8fa6-4c31-9ec3-dfb9e870fa1a/Leaving-Certificate-Specification-Applied-Mathematics_EN_1.pdf#page=18">Source p. 18</url></p>
+      </li>
+      <li xml:id="am-map-15">
+        <title>Vectors</title>
+        <p><xref ref="vector-components" text="custom">Teaching and practice</xref> · <url visual="" href="https://www.curriculumonline.ie/getmedia/46931efd-8fa6-4c31-9ec3-dfb9e870fa1a/Leaving-Certificate-Specification-Applied-Mathematics_EN_1.pdf#page=19">Source p. 19</url></p>
+      </li>
+      <li xml:id="am-map-16">
+        <title>Vector dynamics</title>
+        <p><xref ref="newtons-laws" text="custom">Teaching and practice</xref> · <url visual="" href="https://www.curriculumonline.ie/getmedia/46931efd-8fa6-4c31-9ec3-dfb9e870fa1a/Leaving-Certificate-Specification-Applied-Mathematics_EN_1.pdf#page=19">Source p. 19</url></p>
+      </li>
+      <li xml:id="am-map-17">
+        <title>Projectiles</title>
+        <p><xref ref="projectile-motion" text="custom">Teaching and practice</xref> · <url visual="" href="https://www.curriculumonline.ie/getmedia/46931efd-8fa6-4c31-9ec3-dfb9e870fa1a/Leaving-Certificate-Specification-Applied-Mathematics_EN_1.pdf#page=19">Source p. 19</url></p>
+      </li>
+      <li xml:id="am-map-18">
+        <title>Forces</title>
+        <p><xref ref="free-body-diagrams" text="custom">Teaching and practice</xref> · <url visual="" href="https://www.curriculumonline.ie/getmedia/46931efd-8fa6-4c31-9ec3-dfb9e870fa1a/Leaving-Certificate-Specification-Applied-Mathematics_EN_1.pdf#page=19">Source p. 19</url></p>
+      </li>
+      <li xml:id="am-map-19">
+        <title>Planes and friction</title>
+        <p><xref ref="inclines-friction" text="custom">Teaching and practice</xref> · <url visual="" href="https://www.curriculumonline.ie/getmedia/46931efd-8fa6-4c31-9ec3-dfb9e870fa1a/Leaving-Certificate-Specification-Applied-Mathematics_EN_1.pdf#page=19">Source p. 19</url></p>
+      </li>
+      <li xml:id="am-map-20">
+        <title>Connected masses</title>
+        <p><xref ref="connected-masses" text="custom">Teaching and practice</xref> · <url visual="" href="https://www.curriculumonline.ie/getmedia/46931efd-8fa6-4c31-9ec3-dfb9e870fa1a/Leaving-Certificate-Specification-Applied-Mathematics_EN_1.pdf#page=19">Source p. 19</url></p>
+      </li>
+      <li xml:id="am-map-21">
+        <title>Momentum and impulse</title>
+        <p><xref ref="momentum-collisions" text="custom">Teaching and practice</xref> · <url visual="" href="https://www.curriculumonline.ie/getmedia/46931efd-8fa6-4c31-9ec3-dfb9e870fa1a/Leaving-Certificate-Specification-Applied-Mathematics_EN_1.pdf#page=19">Source p. 19</url></p>
+      </li>
+      <li xml:id="am-map-22">
+        <title>Oblique collisions</title>
+        <p><xref ref="oblique-collisions" text="custom">Teaching and practice</xref> · <url visual="" href="https://www.curriculumonline.ie/getmedia/46931efd-8fa6-4c31-9ec3-dfb9e870fa1a/Leaving-Certificate-Specification-Applied-Mathematics_EN_1.pdf#page=19">Source p. 19</url></p>
+      </li>
+      <li xml:id="am-map-23">
+        <title>Resistance and drag</title>
+        <p><xref ref="resistive-forces" text="custom">Teaching and practice</xref> · <url visual="" href="https://www.curriculumonline.ie/getmedia/46931efd-8fa6-4c31-9ec3-dfb9e870fa1a/Leaving-Certificate-Specification-Applied-Mathematics_EN_1.pdf#page=19">Source p. 19</url></p>
+      </li>
+      <li xml:id="am-map-24">
+        <title>Integration tools</title>
+        <p><xref ref="calculus-tools" text="custom">Teaching and practice</xref> · <url visual="" href="https://www.curriculumonline.ie/getmedia/46931efd-8fa6-4c31-9ec3-dfb9e870fa1a/Leaving-Certificate-Specification-Applied-Mathematics_EN_1.pdf#page=19">Source p. 19</url></p>
+      </li>
+      <li xml:id="am-map-25">
+        <title>Work and energy</title>
+        <p><xref ref="work-energy" text="custom">Teaching and practice</xref> · <url visual="" href="https://www.curriculumonline.ie/getmedia/46931efd-8fa6-4c31-9ec3-dfb9e870fa1a/Leaving-Certificate-Specification-Applied-Mathematics_EN_1.pdf#page=20">Source p. 20</url></p>
+      </li>
+      <li xml:id="am-map-26">
+        <title>Elastic forces</title>
+        <p><xref ref="variable-conservative-force" text="custom">Teaching and practice</xref> · <url visual="" href="https://www.curriculumonline.ie/getmedia/46931efd-8fa6-4c31-9ec3-dfb9e870fa1a/Leaving-Certificate-Specification-Applied-Mathematics_EN_1.pdf#page=20">Source p. 20</url></p>
+      </li>
+      <li xml:id="am-map-27">
+        <title>Circular motion</title>
+        <p><xref ref="vertical-circles" text="custom">Teaching and practice</xref> · <url visual="" href="https://www.curriculumonline.ie/getmedia/46931efd-8fa6-4c31-9ec3-dfb9e870fa1a/Leaving-Certificate-Specification-Applied-Mathematics_EN_1.pdf#page=20">Source p. 20</url></p>
+      </li>
+      <li xml:id="am-map-28">
+        <title>Dimensional checks</title>
+        <p><xref ref="units-dimensions" text="custom">Teaching and practice</xref> · <url visual="" href="https://www.curriculumonline.ie/getmedia/46931efd-8fa6-4c31-9ec3-dfb9e870fa1a/Leaving-Certificate-Specification-Applied-Mathematics_EN_1.pdf#page=20">Source p. 20</url></p>
+      </li>
+    </dl>
+  </p></section>
+  <section>
+    <title>A changing world</title>
+    <p><dl>
+      <li xml:id="am-map-29">
+        <title>Discrete change</title>
+        <p><xref ref="difference-equations" text="custom">Teaching and practice</xref> · <url visual="" href="https://www.curriculumonline.ie/getmedia/46931efd-8fa6-4c31-9ec3-dfb9e870fa1a/Leaving-Certificate-Specification-Applied-Mathematics_EN_1.pdf#page=21">Source p. 21</url></p>
+      </li>
+      <li xml:id="am-map-30">
+        <title>Linear recurrences</title>
+        <p><xref ref="second-order-solutions" text="custom">Teaching and practice</xref> · <url visual="" href="https://www.curriculumonline.ie/getmedia/46931efd-8fa6-4c31-9ec3-dfb9e870fa1a/Leaving-Certificate-Specification-Applied-Mathematics_EN_1.pdf#page=21">Source p. 21</url></p>
+      </li>
+      <li xml:id="am-map-31">
+        <title>Nonlinear recurrences</title>
+        <p><xref ref="nonlinear-recurrence" text="custom">Teaching and practice</xref> · <url visual="" href="https://www.curriculumonline.ie/getmedia/46931efd-8fa6-4c31-9ec3-dfb9e870fa1a/Leaving-Certificate-Specification-Applied-Mathematics_EN_1.pdf#page=21">Source p. 21</url></p>
+      </li>
+      <li xml:id="am-map-32">
+        <title>Discrete applications</title>
+        <p><xref ref="loans-supply" text="custom">Teaching and practice</xref> · <url visual="" href="https://www.curriculumonline.ie/getmedia/46931efd-8fa6-4c31-9ec3-dfb9e870fa1a/Leaving-Certificate-Specification-Applied-Mathematics_EN_1.pdf#page=21">Source p. 21</url></p>
+      </li>
+      <li xml:id="am-map-33">
+        <title>Continuous change</title>
+        <p><xref ref="separable-equations" text="custom">Teaching and practice</xref> · <url visual="" href="https://www.curriculumonline.ie/getmedia/46931efd-8fa6-4c31-9ec3-dfb9e870fa1a/Leaving-Certificate-Specification-Applied-Mathematics_EN_1.pdf#page=21">Source p. 21</url></p>
+      </li>
+      <li xml:id="am-map-34">
+        <title>Reducing order</title>
+        <p><xref ref="reduced-order" text="custom">Teaching and practice</xref> · <url visual="" href="https://www.curriculumonline.ie/getmedia/46931efd-8fa6-4c31-9ec3-dfb9e870fa1a/Leaving-Certificate-Specification-Applied-Mathematics_EN_1.pdf#page=21">Source p. 21</url></p>
+      </li>
+      <li xml:id="am-map-35">
+        <title>Continuous applications</title>
+        <p><xref ref="cooling-model" text="custom">Teaching and practice</xref> · <url visual="" href="https://www.curriculumonline.ie/getmedia/46931efd-8fa6-4c31-9ec3-dfb9e870fa1a/Leaving-Certificate-Specification-Applied-Mathematics_EN_1.pdf#page=21">Source p. 21</url></p>
+      </li>
+      <li xml:id="am-map-36">
+        <title>Numerical methods</title>
+        <p><xref ref="euler-method" text="custom">Teaching and practice</xref> · <url visual="" href="https://www.curriculumonline.ie/getmedia/46931efd-8fa6-4c31-9ec3-dfb9e870fa1a/Leaving-Certificate-Specification-Applied-Mathematics_EN_1.pdf#page=21">Source p. 21</url></p>
+      </li>
+    </dl>
+  </p></section>
+</chapter>

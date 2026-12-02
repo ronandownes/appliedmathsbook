@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<chapter xml:id="numerical-modelling"><title>Compute and challenge a model</title>
+<introduction><p>Purposeful learning: use a computer to extend what can be calculated, while keeping control of units, initial conditions, numerical error and interpretation.</p></introduction>
+<section xml:id="euler-method"><title>Take a short step along the slope</title><p>For <m>y'=f(t,y)</m>, Euler's method uses the current slope over a small step <m>h</m>:</p><p><md number="no">t_{n+1}=t_n+h,\qquad y_{n+1}=y_n+h f(t_n,y_n).</md></p><p>It is a numerical approximation. A smaller step often improves accuracy, but more calculation cannot repair a poor physical model. Compare results with a smaller step and, when available, an exact solution.</p>
+<example><title>Approximate decay</title><statement><p>Use Euler's method with step <m>h=0.5</m> to approximate <m>y(1)</m> for <m>y'=-y</m>, <m>y(0)=1</m>. Compare with the exact value.</p></statement><solution><p><m>y_1=1+0.5(-1)=0.5</m> at <m>t=0.5</m>. Then <m>y_2=0.5+0.5(-0.5)=0.25</m> at <m>t=1</m>. The exact solution gives <m>e^{-1}\approx0.367879</m>. The approximation is too small by about 0.118. With step 0.25, the estimate is <m>0.75^4\approx0.316406</m>, closer but still below the exact value.</p></solution></example>
+<exercise><title>Supported practice</title><statement><p>Use one Euler step of size 0.1 for <m>y'=2y</m>, starting at <m>y(0)=3</m>.</p><p><ol><li><p>Find the starting slope: <m>2y=2(3)=\ldots</m>.</p></li><li><p>Multiply the slope by the step: <m>0.1\times\ldots=\ldots</m>.</p></li><li><p>Add this change to the starting amount 3.</p></li></ol></p></statement><answer><p><m>y(0.1)\approx3+0.1(6)=3.6</m>.</p></answer></exercise>
+<exercise><title>Independent practice</title><statement><p>For <m>y'=-y</m>, show that Euler's recurrence is <m>y_{n+1}=(1-h)y_n</m>. What happens with <m>h=2.5</m> starting at 1? Why is that physically unsuitable for a positive decaying quantity?</p></statement><answer><p>The multiplier is <m>-1.5</m>, so signs alternate and magnitudes grow: 1, -1.5, 2.25, -3.375. The numerical method is unstable for this step size and creates negative amounts.</p></answer></exercise></section>
+<section xml:id="python-model"><title>A reproducible calculation</title><p>This Python example uses a fixed number of steps to avoid drifting past the intended end time. It returns numerical results that can be compared with the exact exponential solution. The accompanying file is <url href="https://github.com/ronandownes/appliedmathsbook/blob/main/examples/euler_decay.py">examples/euler_decay.py</url>.</p>
+<program language="python"><code>import math
+
+def euler_decay(initial, end_time, steps):
+    if steps &lt;= 0 or end_time &lt; 0:
+        raise ValueError("Use positive steps and nonnegative time")
+    h = end_time / steps
+    y = initial
+    for _ in range(steps):
+        y = y - h * y
+    return y
+
+for steps in (2, 4, 10, 100):
+    estimate = euler_decay(1.0, 1.0, steps)
+    error = estimate - math.exp(-1.0)
+    print(steps, round(estimate, 6), round(error, 6))
+</code></program>
+<p>Before trusting a more complex simulation, check a simple case with a known answer, confirm units, test whether reducing the step changes the conclusion, and record the parameters. A plot is evidence of what the code produced; it is not by itself evidence that the underlying assumptions are true.</p></section>
+<section xml:id="capstone-project"><title>Bring the strands together</title><project><title>A school delivery problem</title><statement><p>Design a hypothetical delivery plan between five locations. Represent travel connections as a weighted network and compare two possible routes. Model loading time separately from travel time. Use measured or clearly labelled synthetic distances and times. Investigate how a delay at one location changes the decision. Include a diagram, a justified algorithm, a sensitivity check and a brief written recommendation.</p><p>Extend the investigation by modelling a repeated stock balance at one location or by estimating how travel time changes with speed. State what extra data would be needed to move from a classroom model to a practical plan.</p></statement></project>
+<p>Retrieve the full process without notes: question, representation, assumptions, calculation, checking and revision. Then compare your report with a partner's. Ask which assumption has the greatest effect and what evidence would persuade you to change the recommendation.</p></section>
+</chapter>
