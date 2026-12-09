@@ -92,3 +92,10 @@
 .ptx-content dl dt { margin-top:.7rem; }
 .ptx-content .exercise .statement ol li { margin-block:.45rem; }
 @media print { .wc-book-nav, .wc-reading-tools { display:none !important; } }
+
+/* Let the native Contents button open the sidebar on demand. */
+@media screen and (scripting: enabled) {
+  #ptx-sidebar:not(.visible) {
+    display: none;
+  }
+}
